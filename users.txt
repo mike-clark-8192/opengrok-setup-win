@@ -1,0 +1,57 @@
+=========================================
+OpenGrok Windows Setup - User Credentials
+=========================================
+
+TOMCAT ADMIN CREDENTIALS
+------------------------
+URL:      http://127.0.0.1:8080/manager
+Username: admin
+Password: opengrok123
+Roles:    manager-gui, admin-gui
+Purpose:  Web-based Tomcat administration
+
+TOMCAT MANAGER CREDENTIALS
+--------------------------
+URL:      http://127.0.0.1:8080/manager
+Username: manager
+Password: opengrok123
+Roles:    manager-script, admin-script
+Purpose:  Script-based deployment and management
+
+OPENGROK WEB APPLICATION
+------------------------
+URL:      http://127.0.0.1:8080/opengrok
+Auth:     None (public access)
+Purpose:  Source code browsing and searching
+
+SERVICE LOCATIONS
+-----------------
+Tomcat Home:     C:\work\opengrok\tomcat
+OpenGrok Data:   C:\work\opengrok\data
+Source Root:     C:\work\opengrok\data\src
+Configuration:   C:\work\opengrok\data\etc\configuration.xml
+Logs:           C:\work\opengrok\data\logs
+
+MANAGEMENT SCRIPTS
+------------------
+Setup:          .\setup.ps1         - Initial configuration
+Start Services: .\start-opengrok.ps1 - Start Tomcat/OpenGrok
+Stop Services:  .\stop-opengrok.ps1  - Stop all services
+Reindex:        .\reindex.ps1        - Index/reindex source code
+
+SECURITY NOTES
+--------------
+- All services configured to listen on 127.0.0.1 (localhost only)
+- No external access without additional configuration
+- Change default passwords for production use
+- Tomcat manager access restricted by default
+
+TROUBLESHOOTING
+---------------
+Tomcat Logs:    C:\work\opengrok\tomcat\logs\catalina.*.log
+OpenGrok Logs:  C:\work\opengrok\data\logs\opengrok*.log
+Config Check:   C:\work\opengrok\data\etc\configuration.xml
+
+=========================================
+Generated: 2025-09-02
+=========================================
